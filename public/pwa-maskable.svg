@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Memora app icon maskable">
+  <defs>
+    <radialGradient id="bg" cx="35%" cy="28%" r="90%">
+      <stop offset="0%" stop-color="#334155" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)" />
+  <circle cx="286" cy="230" r="130" fill="#f8fafc" />
+  <circle cx="330" cy="210" r="120" fill="#0f172a" />
+  <circle cx="190" cy="170" r="18" fill="#f8fafc" />
+</svg>
