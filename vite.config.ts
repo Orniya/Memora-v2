@@ -28,15 +28,15 @@ export default defineConfig(({ mode }) => {
             start_url: '/',
             icons: [
               {
-                src: '/pwa-icon.svg',
-                sizes: 'any',
-                type: 'image/svg+xml',
+                src: '/favicon.png',
+                sizes: '729x729',
+                type: 'image/png',
                 purpose: 'any',
               },
               {
-                src: '/pwa-maskable.svg',
-                sizes: 'any',
-                type: 'image/svg+xml',
+                src: '/favicon.png',
+                sizes: '729x729',
+                type: 'image/png',
                 purpose: 'maskable',
               },
             ],
